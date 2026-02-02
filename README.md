@@ -51,7 +51,7 @@ Every contribution helps me dedicate more time to building useful tools and cont
 
 ## 📫 Let's Connect
 
-- 🌐 [Somhack.com](https://somhack.com)
+- 🌐 [Portfolio](https://github.com/abdishakur1000/abdishakur-cv-web)
 - 📍 Toronto, Canada
 - 💼 Open for opportunities
 
