@@ -13,7 +13,7 @@ I design and build production systems for real businesses. My work spans SaaS pl
 | **[SponsorlyHQ](https://github.com/abdishakur1000/sponsorlyhq)** | Sponsorship platform connecting YouTube creators with brands | Next.js, Node.js, TypeScript |
 | **[IFI Waste Management](https://github.com/abdishakur1000/ifi-waste-management)** | End-to-end waste operations system for tracking, routing, and reporting | Django, Next.js, PostgreSQL |
 | **[3D Floors](https://github.com/abdishakur1000/3dfloors-app)** | Business management app for a flooring company | React, Python, Django |
-| **[Dispatch Management](https://github.com/abdishakur1000/Dispache-Managment)** | Real-time dispatch and operations system | TypeScript |
+| **[Dispatch Management](https://github.com/abdishakur1000/Dispatch-Management)** | Real-time dispatch and operations system | TypeScript |
 
 ---
 
