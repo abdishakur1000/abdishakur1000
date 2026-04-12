@@ -1,60 +1,53 @@
-# 👋 Hi, I'm Abdishakur Fifa
+# Abdishakur Fifa
 
-**Full-Stack Developer** from Toronto 🇨🇦 | Building real-world applications that solve problems
+**Full-Stack Developer & Software Builder** — Toronto, Canada
 
----
-
-## 🚀 What I Do
-
-I build production-ready web applications using modern tech stacks. My focus is on creating scalable, maintainable solutions for real business needs.
-
-**Current Projects:**
-- 🗑️ **IFI Waste Management** — Complete waste management system (Django + Next.js)
-- 🎯 **SponsorlyHQ** — Creator sponsorship platform connecting brands with YouTubers
-- 🏢 **3D Floors** — Business management application
+I design and build production systems for real businesses. My work spans SaaS platforms, operations software, e-commerce, and AI-powered automation. I focus on shipping products that solve actual problems, not just demo projects.
 
 ---
 
-## 💻 Tech Stack
+## What I'm Building
 
-**Backend:** Python • Django • Node.js • PostgreSQL • REST APIs  
-**Frontend:** React • Next.js • TypeScript • Tailwind CSS  
-**Tools:** Git • Docker • Linux • AWS
-
----
-
-## 🎯 Open to Work
-
-I'm available for:
-- 💼 Contract projects
-- 🐛 Bug bounties
-- 🔧 Open source contributions
-- 💡 Consulting
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **[SponsorlyHQ](https://github.com/abdishakur1000/sponsorlyhq)** | Sponsorship platform connecting YouTube creators with brands | Next.js, Node.js, TypeScript |
+| **[IFI Waste Management](https://github.com/abdishakur1000/ifi-waste-management)** | End-to-end waste operations system for tracking, routing, and reporting | Django, Next.js, PostgreSQL |
+| **[3D Floors](https://github.com/abdishakur1000/3dfloors-app)** | Business management app for a flooring company | React, Python, Django |
+| **[Dispatch Management](https://github.com/abdishakur1000/Dispache-Managment)** | Real-time dispatch and operations system | TypeScript |
 
 ---
 
-## 📊 GitHub Stats
+## Tech Stack
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdishakur1000&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117)
-
----
-
-## 🤝 Support My Work
-
-If you find my projects helpful or want to support open source development:
-
-[![Sponsor](https://img.shields.io/badge/Sponsor-💖-ff69b4?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/abdishakur1000)
-
-Every contribution helps me dedicate more time to building useful tools and contributing to the open source community.
+```
+Backend       Python · Django · Node.js · PostgreSQL · REST APIs
+Frontend      React · Next.js · TypeScript · Tailwind CSS
+DevOps        Docker · Linux · AWS · Git
+Automation    AI integrations · n8n workflows · scripting
+```
 
 ---
 
-## 📫 Let's Connect
+## Current Focus
 
-- 🌐 [Portfolio](https://github.com/abdishakur1000/abdishakur-cv-web)
-- 📍 Toronto, Canada
-- 💼 Open for opportunities
+- Scaling SponsorlyHQ as a creator economy platform
+- Building AI-driven automation into business tools
+- Shipping production SaaS and e-commerce systems
 
 ---
 
-*Building solutions, one commit at a time.* ⚡
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdishakur1000&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)
+
+---
+
+## Contact
+
+- **Portfolio:** [abdishakur-cv-web](https://github.com/abdishakur1000/abdishakur-cv-web)
+- **Location:** Toronto, Canada
+- **Open to:** Contract work, consulting, and collaboration on production systems
+
+---
+
+*I build software that runs businesses.*
